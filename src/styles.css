@@ -1,0 +1,70 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  background: #fafaf8;
+  color: #222;
+  font-family: 'Courier Prime', 'Courier New', Courier, monospace;
+  font-size: 16px;
+  line-height: 1.7;
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+}
+
+main {
+  min-height: 100vh;
+  max-width: 40rem;
+  margin: 0 auto;
+  padding: 2rem;
+  display: grid;
+  place-content: center;
+}
+
+.photo {
+  display: block;
+  width: 88px;
+  height: 88px;
+  object-fit: cover;
+  margin-bottom: 2rem;
+  filter: grayscale(1);
+  transition: filter 0.3s;
+}
+
+.photo:hover {
+  filter: none;
+}
+
+h1 {
+  margin: 0;
+  font-size: 1rem;
+  font-weight: 700;
+}
+
+p {
+  margin: 0;
+}
+
+.muted {
+  color: #888;
+}
+
+nav {
+  margin-top: 2rem;
+}
+
+a {
+  color: inherit;
+  text-underline-offset: 0.25em;
+  text-decoration-color: #bbb;
+}
+
+a:hover,
+a:focus-visible {
+  text-decoration-color: currentColor;
+}
